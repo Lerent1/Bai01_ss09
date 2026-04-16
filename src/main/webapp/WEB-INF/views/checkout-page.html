@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Checkout</title>
+</head>
+<body>
+
+<!--Phần 1 – Vì sao giỏ hàng “mất trí nhớ”?
+
+Nguyên nhân chính không phải do logic add sai,
+ mà nằm ở cơ chế của HttpServletRequest kết hợp với redirect.
+
+Sai ở việc dùng HttpServletRequest để lưu state
+- Kết hợp với redirect → mất dữ liệu
+- request chỉ sống trong 1 request duy nhất
+ -->
+
+<h2>Trang thanh toan</h2>
+
+<p th:text="${message}"></p>
+
+<ul>
+    <li th:each="item : ${cart}" th:text="${item}"></li>
+</ul>
+<br>
+<a href="/">Quay lai shop</a>
+<br>
+<a href="/clear-cart">Xoa gio hang</a>
+
+</body>
+</html>

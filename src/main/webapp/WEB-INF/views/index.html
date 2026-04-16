@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Shop</title>
+</head>
+<body>
+
+<h2>Danh sach san pham</h2>
+
+<form action="/add-to-cart" method="post">
+    <button name="productId" value="SP1">Thêm SP1</button>
+    <button name="productId" value="SP2">Thêm SP2</button>
+    <button name="productId" value="SP3">Thêm SP3</button>
+</form>
+
+<br>
+<a href="/checkout">Đi tới thanh toán</a>
+
+</body>
+</html>
